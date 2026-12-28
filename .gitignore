@@ -1,0 +1,11 @@
+.reader/
+.venv/
+__pycache__/
+*.py[cod]
+.env*
+*.wav
+*.mp3
+*.webm
+*.safetensors
+*.bin
+*.parquet
